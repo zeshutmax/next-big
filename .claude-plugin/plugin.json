@@ -10,8 +10,11 @@
   "homepage": "https://nextbig.io/mcp",
   "repository": "https://github.com/zeshutmax/next-big",
   "license": "MIT",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://nextbig.io/privacy",
+  "termsOfServiceUrl": "https://nextbig.io/terms",
+  "supportUrl": "https://github.com/zeshutmax/next-big/issues",
+  "documentationUrl": "https://nextbig.io/mcp",
   "keywords": [
     "search-trends",
     "google-trends",
