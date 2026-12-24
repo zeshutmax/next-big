@@ -1,0 +1,15 @@
+{
+  "name": "next-big",
+  "owner": {
+    "name": "Next Big",
+    "url": "https://nextbig.io"
+  },
+  "description": "Next Big's plugin for US search trends.",
+  "plugins": [
+    {
+      "name": "next-big",
+      "source": "./",
+      "description": "US search trends: rising, cooling and fading."
+    }
+  ]
+}

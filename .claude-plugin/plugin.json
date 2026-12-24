@@ -1,0 +1,28 @@
+{
+  "name": "next-big",
+  "displayName": "Next Big",
+  "version": "1.0.0",
+  "description": "Look up which US searches are rising, cooling or fading, with the numbers behind each and a link to its page on nextbig.io.",
+  "author": {
+    "name": "Next Big",
+    "url": "https://nextbig.io"
+  },
+  "homepage": "https://nextbig.io/mcp",
+  "repository": "https://github.com/zeshutmax/next-big",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://nextbig.io/privacy",
+  "keywords": [
+    "search-trends",
+    "google-trends",
+    "market-research",
+    "product-research",
+    "content-ideas"
+  ],
+  "mcpServers": {
+    "next-big": {
+      "type": "http",
+      "url": "https://app.nextbig.io/mcp"
+    }
+  }
+}
